@@ -1,0 +1,7 @@
+br/com/exemplo/ssotoken/service/SsoTokenService$1.class
+br/com/exemplo/ssotoken/dto/SsoTokenResponse.class
+br/com/exemplo/ssotoken/controller/SsoTokenController.class
+br/com/exemplo/ssotoken/service/SsoTokenService.class
+br/com/exemplo/ssotoken/config/SsoProperties.class
+br/com/exemplo/ssotoken/SsoTokenApplication.class
+br/com/exemplo/ssotoken/config/RestTemplateConfig.class

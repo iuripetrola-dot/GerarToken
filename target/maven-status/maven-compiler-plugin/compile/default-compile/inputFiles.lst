@@ -1,0 +1,6 @@
+/home/iuri/iuri.petrola@gmail.com-OneDrive/projetos/spring-sso-token/src/main/java/br/com/exemplo/ssotoken/config/RestTemplateConfig.java
+/home/iuri/iuri.petrola@gmail.com-OneDrive/projetos/spring-sso-token/src/main/java/br/com/exemplo/ssotoken/config/SsoProperties.java
+/home/iuri/iuri.petrola@gmail.com-OneDrive/projetos/spring-sso-token/src/main/java/br/com/exemplo/ssotoken/dto/SsoTokenResponse.java
+/home/iuri/iuri.petrola@gmail.com-OneDrive/projetos/spring-sso-token/src/main/java/br/com/exemplo/ssotoken/controller/SsoTokenController.java
+/home/iuri/iuri.petrola@gmail.com-OneDrive/projetos/spring-sso-token/src/main/java/br/com/exemplo/ssotoken/SsoTokenApplication.java
+/home/iuri/iuri.petrola@gmail.com-OneDrive/projetos/spring-sso-token/src/main/java/br/com/exemplo/ssotoken/service/SsoTokenService.java
